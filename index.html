@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vent Streetwear</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet" />
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme color" content="#000000">
+
+    <script>
+        if ("serviceWoker" in navigator) {
+            navigator.serviceWorker.register("service-workwe.js")
+            .then (() => console.log("Service Worker registrado"))
+            .catch( err => console.log(" Erro no SW:", err));
+        }
+    </script>
+
+
+</head>
+
+<body>
+    <h1>Vent Streetwear</h1>
+
+    <img src="street.jpg" alt="Loja de roupas" />
+
+    <div class="container">
+        <h2>Novidades</h2>
+        <p>
+            Confira nossa coleção de roupas e encontre peças para todos os estilos.
+        </p>
+        <div class="topicos">
+            <div class="produto">
+                <h3>Camiseta Oversized</h3>
+                <p>Camiseta confortável e moderna.</p>
+                <p>Preço: R$ 89,90</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="produto">
+                <h3>Calça Cargo</h3>
+                <p>Estilo e conforto para o dia a dia.</p>
+                <p>Preço: R$ 149,90</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="produto">
+                <h3>Moletom Streetwear</h3>
+                <p>Ideal para completar seu visual.</p>
+                <p>Preço: R$ 179,90</p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <h2>Categorias</h2>
+        <p>Conheça nossas opções de roupas:</p>
+
+        <ul>
+            <li>Camisetas</li>
+            <li>Calças</li>
+            <li>Moletons</li>
+            <li>Jaquetas</li>
+        </ul>
+
+        <h2>Contato</h2>
+        <p>Entre em contato conosco.</p>
+
+        <div>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Seu nome" />
+        </div>
+        <div>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="Seu e-mail" />
+        </div>
+        <div>
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+        </div>
+    </div>
+</body>
+
+</html>
