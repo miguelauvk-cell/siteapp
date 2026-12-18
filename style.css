@@ -58,6 +58,7 @@ img {
     padding: 25px;
     border: 1px solid #cccccc;
     border-radius: 10px;
+    flex-direction: column;
 }
 .produto h3 {
     color: #030303;
